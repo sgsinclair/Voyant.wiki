@@ -4,10 +4,12 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
 
 1. The Voyant Notebooks code consists of the 'trombone' and 'Voyant' projects under github user [@sgsinclair](https://github.com/sgsinclair?source=cc).  In order to work with them, sign up for an account on [github.com](https://github.com/), and download the Github desktop client from [mac.github.com](http://mac.github.com/).
 
+[TO BE REMOVED]
 **Directory/File Placement**
 
 1. In your root directory create a directory called 'git' (if not already present). 
 1. Download the 'trombone' and 'Voyant' projects' code from their respective github pages by clicking 'Clone in Desktop.'  This will bring up the Github desktop app.  Direct it to download the projects as 'trombone' and 'Voyant' in the 'git' directory you just created.
+[/TO BE REMOVED]
 
 **Eclipse Downloads**
 
@@ -20,9 +22,13 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
 
 1. Open Eclipse and go to 'Eclipse->Preferences' [screenshot]
 1. Select 'Tomcat' in the Preferences window, select Tomcat version 7.x, and set Tomcat home to '/usr/local/tomcat'.  Click OK. [screenshot]
-1. Go to 'Help->Install New Software'. [screenshot]
+[TO BE REMOVED] 1. Go to 'Help->Install New Software'. [screenshot] [/TO BE REMOVED]
 1. Go to 'File->Import' [screenshot]
 1. In the Import window select 'Git->Projects from Git' and Click Next. [screenshot]
 1. Select 'Clone URI', and then click Next again. [screenshot]
-1. In the Location box, for 'URI' type 'https://github.com/sgsinclair/trombone.git', for 'Host' type 'github.com' and for 'Repository Path' type '/sgsinclair/trombone.git' and click 'Next' [screenshot]
-1. Select the 'master' branch and click 'Next' again
+1. In the Location box, for 'URI' type 'https://github.com/sgsinclair/trombone.git', ('Host' and 'Repository Path' will be automatically filled in) and click 'Next' [screenshot]
+1. Select the 'master' branch, click 'Next', and click 'Next' again in the Local Destination window. [screenshots]
+1. The 'trombone' project will be imported from github. Select 'Import as general project', click 'Next' and click 'Finish' on the next. [screenshots]
+1. Open the Eclipse Project Explorer by clicking on the icon on the left.  Context click the 'trombone' project, select 'Configure' and 'Convert to Maven Project' [screenshot]
+1. Repeat the project import process above for 'Voyant', substituting 'Voyant.git' for 'trombone.git' in step 6.
+1. Convert the 'Voyant' project to a Maven project as you did in step 9 for 'trombone'
