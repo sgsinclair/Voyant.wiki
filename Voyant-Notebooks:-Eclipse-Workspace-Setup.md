@@ -31,4 +31,8 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
 1. The 'trombone' project will be imported from github. Select 'Import as general project', click 'Next' and click 'Finish' on the next. [screenshots]
 1. Open the Eclipse Project Explorer by clicking on the icon on the left.  Context click the 'trombone' project, select 'Configure' and 'Convert to Maven Project' [screenshot]
 1. Repeat the project import process above for 'Voyant', substituting 'Voyant.git' for 'trombone.git' in step 6.
-1. Convert the 'Voyant' project to a Maven project as you did in step 9 for 'trombone'
+1. Convert the 'Voyant' project to a Maven project as you did in step 9 for 'trombone', keeping in mind the capital 'V' in the project name.
+1. Context click on the 'Voyant' project and click on 'Properties'.  Click on 'Java Build Path' on the left and then click on the 'Projects' tab. [screenshot]
+1. Click 'Add' and select the trombone project, and click OK.
+1. Click on 'Tomcat' on the left and check 'Is a Tomcat Project' in the 'General' tab.
+1. Then click on the 'DevLoader Classpath' tab and check 'Activate DevLoader'
