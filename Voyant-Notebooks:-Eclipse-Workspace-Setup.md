@@ -4,25 +4,17 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
 
 1. The Voyant Notebooks code consists of the 'trombone' and 'Voyant' projects under github user [@sgsinclair](https://github.com/sgsinclair?source=cc).  In order to work with them, sign up for an account on [github.com](https://github.com/), and download the Github desktop client from [mac.github.com](http://mac.github.com/).
 
-[TO BE REMOVED]
-**Directory/File Placement**
-
-1. In your root directory create a directory called 'git' (if not already present). 
-1. Download the 'trombone' and 'Voyant' projects' code from their respective github pages by clicking 'Clone in Desktop.'  This will bring up the Github desktop app.  Direct it to download the projects as 'trombone' and 'Voyant' in the 'git' directory you just created.
-[/TO BE REMOVED]
-
 **Eclipse Downloads**
 
 1. Download [Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/), unzip the download and add the resultant 'eclipse' folder to your Applications directory.
-1. Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi), listed under the heading 'Core'.  Unzip the download and copy the resultant directory 'apache-tomcat-7.0.47' into your '~/usr/local' directory.  
+1. Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi), listed under the heading 'Core'.  Unzip the download and copy the resultant directory 'apache-tomcat-7.0.47' into your '/usr/local' directory. (Note: The 'usr' directory is hidden.  You can navigate to it via the Terminal App.)
 1. Download the [Sysdeo Eclipse Tomcat Launcher plugin](http://www.eclipsetotale.com/tomcatPlugin.html), version 3.3.  Unzip the download and place the 'com.sysdeo.eclipse.tomcat_3.3.0' folder under 'plugins' in the 'eclipse' folder you just placed in Applications.
-1. Open the 'com.sysdeo.eclipse.tomcat_3.3.0' folder and copy the 'DevLoaderTomcat7.jar' to the '~/usr/local/apache-tomcat-7.0.47/lib' folder
+1. Open the 'com.sysdeo.eclipse.tomcat_3.3.0' folder and copy the 'DevLoaderTomcat7.jar' to the '/usr/local/apache-tomcat-7.0.47/lib' folder
 
 **Eclipse Workspace Setup**
 
 1. Open Eclipse, and selecting either the default or your preferred workspace folder. Go to 'Eclipse->Preferences' [screenshot]
 1. Select 'Tomcat' in the Preferences window, select Tomcat version 7.x, and set Tomcat home to '/usr/local/tomcat'.  Click OK. [screenshot]
-[TO BE REMOVED] 1. Go to 'Help->Install New Software'. [screenshot] [/TO BE REMOVED]
 1. Go to 'File->Import' [screenshot]
 1. In the Import window select 'Git->Projects from Git' and Click Next. [screenshot]
 1. Select 'Clone URI', and then click Next again. [screenshot]
@@ -43,4 +35,4 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
   *  org.eclipse.m2e.MAVEN2_CLASSPATH_CONTAINER [screenshot]
 1. Go back to 'Eclipse->Preferences' and click on 'Server->Runtime Environments' on the left. [screenshot]
 1. Click 'Add' and select 'Apache Tomcat v7.0' in the 'New Server Runtime Environment' window and click Next. [screenshot]
-1. In the 'Tomcat Server' window, set the 'Tomcat installation directory' by clicking 'Browse' and navigating to and selecting your 'usr/local/apache-tomcat-7.0.47' directory. Click 'Finish' and then click OK in the Preferences window. [screenshot]
+1. In the 'Tomcat Server' window, set the 'Tomcat installation directory' to 'usr/local/apache-tomcat-7.0.47' directory. Click 'Finish' and then click OK in the Preferences window. [screenshot]
