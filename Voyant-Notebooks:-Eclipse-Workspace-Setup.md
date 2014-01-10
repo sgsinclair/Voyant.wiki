@@ -9,9 +9,20 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
 1. In your root directory create a directory called 'git' (if not already present). 
 1. Download the 'trombone' and 'Voyant' projects' code from their respective github pages by clicking 'Clone in Desktop.'  This will bring up the Github desktop app.  Direct it to download the projects as 'trombone' and 'Voyant' in the 'git' directory you just created.
 
-**Eclipse Setup**
+**Eclipse Downloads**
 
 1. Download [Eclipse IDE for Java EE Developers](http://www.eclipse.org/downloads/), unzip the download and add the resultant 'eclipse' folder to your Applications directory.
-1. Download Apache Tomcat 7, listed under the heading 'Core', [here](http://tomcat.apache.org/download-70.cgi).  Unzip the download and copy the resultant directory 'apache-tomcat-7.0.47' into your '~/usr/local' directory.  Note: This directory is hidden. To navigate to it, use the 'Terminal' app.
-1. Download the Sysdeo Eclipse Tomcat Launcher plugin, version 3.3, from [here](http://www.eclipsetotale.com/tomcatPlugin.html).  Unzip the download and place the 'com.sysdeo.eclipse.tomcat_3.3.0' folder under your Eclipse directory.
+1. Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi), listed under the heading 'Core'.  Unzip the download and copy the resultant directory 'apache-tomcat-7.0.47' into your '~/usr/local' directory.  Note: The 'usr' directory is hidden. To navigate to it, use the 'Terminal' app.
+1. Download the [Sysdeo Eclipse Tomcat Launcher plugin](http://www.eclipsetotale.com/tomcatPlugin.html), version 3.3.  Unzip the download and place the 'com.sysdeo.eclipse.tomcat_3.3.0' folder under 'plugins' in the 'eclipse' folder you just placed in Applications.
 1. Open the 'com.sysdeo.eclipse.tomcat_3.3.0' folder and copy the 'DevLoaderTomcat7.jar' to the '~/usr/local/apache-tomcat-7.0.47/lib' folder
+
+**Eclipse Workspace Setup**
+
+1. Open Eclipse and go to 'Eclipse->Preferences' [screenshot]
+1. Select 'Tomcat' in the Preferences window, select Tomcat version 7.x, and set Tomcat home to '/usr/local/tomcat'.  Click OK. [screenshot]
+1. Go to 'Help->Install New Software'. [screenshot]
+1. Go to 'File->Import' [screenshot]
+1. In the Import window select 'Git->Projects from Git' and Click Next. [screenshot]
+1. Select 'Clone URI', and then click Next again. [screenshot]
+1. In the Location box, for 'URI' type 'https://github.com/sgsinclair/trombone.git', for 'Host' type 'github.com' and for 'Repository Path' type '/sgsinclair/trombone.git' and click 'Next' [screenshot]
+1. Select the 'master' branch and click 'Next' again
