@@ -33,6 +33,3 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
   *  Everything under .m2/repository/org/eclipse/jetty/
   *  /trombone/target/test-classes
   *  org.eclipse.m2e.MAVEN2_CLASSPATH_CONTAINER [screenshot]
-1. Go back to 'Eclipse->Preferences' and click on 'Server->Runtime Environments' on the left. [screenshot]
-1. Click 'Add' and select 'Apache Tomcat v7.0' in the 'New Server Runtime Environment' window and click Next. [screenshot]
-1. In the 'Tomcat Server' window, set the 'Tomcat installation directory' to 'usr/local/apache-tomcat-7.0.47' directory. Click 'Finish' and then click OK in the Preferences window. [screenshot]
