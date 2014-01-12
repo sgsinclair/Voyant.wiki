@@ -14,7 +14,7 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
 **Eclipse Workspace Setup**
 
 1. Open Eclipse, and select either the default or your preferred workspace folder. Go to 'Eclipse->Preferences'. [[images/eclipse-setup/1 - Eclipse Tomcat Preferences.png]] [[images/eclipse-setup/2 - Eclipse Preferences - Open Window.png]]
-1. Select 'Tomcat' in the Preferences window, select 'Tomcat version 7.x', and set 'Tomcat home' to '/usr/local/tomcat'.  Click OK. [[images/eclipse-setup/3 - Eclipse-Tomcat Setup.png]]
+1. Select 'Tomcat' in the Preferences window, select 'Tomcat version 7.x', and set 'Tomcat home' to '/usr/local/apache-tomcat-7.0.47'.  Click OK. [[images/eclipse-setup/3 - Eclipse-Tomcat Setup.png]]
 1. Go to 'File->Import'. [[images/eclispe/5 - Import trombone 1.png]]
 1. In the Import window select 'Git->Projects from Git' and Click Next. [[images/eclispe/6 - Import trombone 2.png]]
 1. Select 'Clone URI', and then click Next again. [[images/eclispe/7 - Import trombone 3.png]]
