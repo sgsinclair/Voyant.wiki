@@ -37,5 +37,5 @@ The instructions below pertain to setting up a workspace in Eclipse Kepler on Ma
 
 **Starting up Voyant Notebooks**
 
-1. To start Voyant Notebooks, click on the Apache Tomcat button in the Eclipse toolbar, which will start up the server for the webapp. (The button looks like a cat - the one without the X or curved arrow.) [[images/eclipse-setup/18 - Tomcat Buttons.png]]
+1. To start Voyant Notebooks, click on the Apache Tomcat button in the Eclipse toolbar, which will start up the server for the webapp. (The button looks like a cat - the one without the X or curved arrow.)<br> [[images/eclipse-setup/18 - Tomcat Buttons.png]]
 1. Once you see the message, 'INFO: Server startup in X ms', you can go to your browser and find Voyant Notebooks running at 'localhost:8080/voyant/notebook/'. [[images/eclipse-setup/19 - Voyant Notebooks Browser View.png]]
