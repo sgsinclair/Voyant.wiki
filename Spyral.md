@@ -1,5 +1,6 @@
 # Spyral Account
 * Default uses GitHub account for identification and storage.
+* Does it make sense to allow Google Docs to be used instead, like with Colab?
 * Local install could use local git instead, specified by a config parameter.
 
 # User Stories / Use Cases
